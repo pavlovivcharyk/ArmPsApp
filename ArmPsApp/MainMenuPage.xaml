@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ArmPsApp.MainMenuPage"
+             Title="Головне меню"
+             BackgroundColor="#1E1E1E">
+
+    <ScrollView>
+        <VerticalStackLayout Padding="30"
+                             Spacing="18"
+                             HorizontalOptions="Center">
+
+            <Label Text="ArmPsApp"
+                   FontSize="24"
+                   TextColor="White"
+                   HorizontalOptions="Center" />
+
+            <Label x:Name="UserInfoLabel"
+                   FontSize="15"
+                   TextColor="#CCCCCC"
+                   HorizontalOptions="Center" />
+
+            <Button Text="Працівники"
+                    WidthRequest="260"
+                    HeightRequest="55"
+                    CornerRadius="10"
+                    Clicked="OnWorkersClicked" />
+
+            <Button Text="Програмне забезпечення"
+                    WidthRequest="260"
+                    HeightRequest="55"
+                    CornerRadius="10"
+                    Clicked="OnSoftwareClicked" />
+
+            <Button Text="Замовлення"
+                    WidthRequest="260"
+                    HeightRequest="55"
+                    CornerRadius="10"
+                    Clicked="OnOrdersClicked" />
+
+            <Button Text="Вийти"
+                    WidthRequest="160"
+                    HeightRequest="45"
+                    BackgroundColor="#C62828"
+                    TextColor="White"
+                    CornerRadius="20"
+                    HorizontalOptions="Center"
+                    Clicked="OnLogoutClicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

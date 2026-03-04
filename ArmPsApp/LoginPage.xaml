@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="ArmPsApp.LoginPage"
+             Title="Логін"
+             BackgroundColor="#1E1E1E">
+
+    <VerticalStackLayout Padding="30" Spacing="15" VerticalOptions="Center">
+
+        <Label Text="Вхід"
+               FontSize="28"
+               TextColor="White"
+               HorizontalOptions="Center"/>
+
+        <Entry x:Name="LoginEntry"
+               Placeholder="Логін"
+               TextColor="White"
+               BackgroundColor="#2A2A2A"
+               ReturnType="Next" />
+
+        <Entry x:Name="PasswordEntry"
+               Placeholder="Пароль"
+               IsPassword="True"
+               TextColor="White"
+               BackgroundColor="#2A2A2A"
+               ReturnType="Done" />
+
+        <Button Text="Увійти"
+                HeightRequest="50"
+                CornerRadius="10"
+                Clicked="OnLoginClicked" />
+
+    </VerticalStackLayout>
+</ContentPage>
